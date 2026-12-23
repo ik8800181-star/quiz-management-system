@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="276" viewBox="0 0 960 276" font-family="Arial,sans-serif">
+<defs><linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#101528"/><stop offset="1" stop-color="#34275e"/></linearGradient></defs>
+<rect width="960" height="276" rx="22" fill="url(#bg)"/>
+<g fill="#fff" font-weight="bold"><text x="40" y="53" font-size="18" fill="#bcf891" letter-spacing="3">01  /  MY FIRST PROJECT</text>
+<text x="38" y="124" font-size="54">Quiz Management</text><text x="38" y="182" font-size="54">System</text>
+<text x="41" y="234" font-size="21" fill="#c8c3eb">C   /   Programming Fundamentals</text></g>
+<rect x="574" y="38" width="350" height="200" rx="16" fill="#101225" stroke="#8478bf"/>
+<circle cx="601" cy="61" r="5" fill="#ff9195"/><circle cx="619" cy="61" r="5" fill="#fbd980"/><circle cx="637" cy="61" r="5" fill="#bcf891"/>
+<g font-family="monospace" font-size="19" fill="#f7f4ff"><text x="598" y="111">What is 6 times 7?</text><text x="598" y="152" fill="#bdb0ff">&gt; 42</text><text x="598" y="197" fill="#bcf891">Score: 10</text></g>
+<rect x="650" y="134" width="10" height="21" fill="#bcf891"><animate attributeName="opacity" values="1;1;0;0;1" dur="1.6s" repeatCount="indefinite"/></rect></svg>

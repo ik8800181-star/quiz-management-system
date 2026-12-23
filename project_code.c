@@ -53,7 +53,7 @@ int choice;
         	printf("5. Display user progress\n");
         	printf("6. Exit\n");
         	printf("Enter your choice: ");
-        	scanf("%d", &choice);
+        	if (scanf("%d", &choice) != 1) return 0;
 
         	// Switch statement to handle user's choice
         	switch (choice) 
@@ -68,7 +68,7 @@ int choice;
            	{							//choice is 3.
 char username[50];							// ask user for inter the user name
 		printf("Enter your username: ");
-		scanf("%s", username);
+		scanf("%49s", username);
 int userIndex = findUserIndex(username);
                 	if (userIndex != -1) 
                 	{						// condition when inder number is not 1
@@ -87,7 +87,7 @@ int userIndex = findUserIndex(username);
             	{							//choice is 5.
 char username[50];							// ask user for enter user name 
                 printf("Enter username to display progress: ");
-                scanf("%s", username);
+                scanf("%49s", username);
                 displayUserProgress(username);				//call function for the display of user progress
                 break;
             	}
@@ -116,7 +116,7 @@ void addQuestion()
 		// Remove the newline character
         	//  for correct answer and points
         	printf("Enter the correct answer: ");
-       		scanf("%s", quizQuestions[questionCount].correctAnswer);
+       		scanf("%49s", quizQuestions[questionCount].correctAnswer);
 
         	printf("Enter the points for this question: ");
         	scanf("%d", &quizQuestions[questionCount].points);
@@ -150,7 +150,7 @@ void displayQuestions()
 // Function to take the quiz
 void takeQuiz(int userId)
 {
-int userScore = 0;
+int userScore = users[userId].score;
     		for (int i = 0; i < questionCount; i++) 
     		{
         		if (users[userId].answeredQuestions[i] != 1) 
@@ -158,7 +158,7 @@ int userScore = 0;
             	// ask user for an answer
 char userAnswer[MAX_ANSWER_LENGTH];
             	printf("Question %d: %s\nYour answer: ", i + 1, quizQuestions[i].question);
-            	scanf("%s", userAnswer);
+            	scanf("%49s", userAnswer);
 
             	// Check if the answer is correct and update user's score
             		if (strcmp(userAnswer, quizQuestions[i].correctAnswer) == 0) 
@@ -198,7 +198,7 @@ void createUser()
     			{
         								// Prompt for a new username
         	printf("Enter your username: ");
-        	scanf("%s", users[userCount].username);
+        	scanf("%49s", users[userCount].username);
 
         	// Initialize answeredQuestions array to 0 (not answered)
         	for (int i = 0; i < questionCount; i++) 
